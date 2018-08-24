@@ -6,4 +6,6 @@ ClassID:**56**
 
 Software's installed in Tutorial-1:
 
-* **GITHUB **
+                                                   ##  **GITHUB **
+ * First download Github Desktop from browser.
+ * Then create an account in Github and create a repository.
