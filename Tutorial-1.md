@@ -35,7 +35,7 @@ ClassID:**56**
 
 ## **CREATLY**
 
- * Signup Creatly from the web browser for drawing diagrams.
+ * Signup Creatly from the web browser for drawing UML diagrams.
 
 ![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/photos/creatly.jpg)
 
