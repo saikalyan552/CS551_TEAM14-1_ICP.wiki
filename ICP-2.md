@@ -16,7 +16,7 @@ The main objective of this ICP is to create a simple web application which shows
 ## **APPROACH**
 
 ### **Step 1:** 
-First, we need to launch the web application and in that application, there are two fields: Enter State and City and a button "get weather".
+First, we need to launch the web application and in the browser and there are two fields: Enter State and City and a button "get weather".
 
 ![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/weather%20photos/firstmain.PNG)
 
