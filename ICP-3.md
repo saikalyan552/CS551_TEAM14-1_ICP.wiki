@@ -29,24 +29,6 @@ Now, User needs to enter an item and click press and application will display ca
 
 ### **SOURCE CODE APPROACH**
 
-### **HTML**
-
-![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/weather%20photos/index.jpg)
-
-* In this HTML code, we design page layout, input fields and button. On click of a button, it calls "get weather" function.
-
-
-### **CSS**
-
-![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/weather%20photos/style.jpg)
-
-* CSS is used for styling the page, setting background images, colours and aligning text.
-
-### **Javascript**
-
-![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/weather%20photos/js.jpg)
-
-* In this JS we use AngularJS to pass the state and city name to make API call to "Wuderground.com" to get hourly data and from that, we take first 5 hours of data and icons.
 
 ## **REFERENCE**
 
