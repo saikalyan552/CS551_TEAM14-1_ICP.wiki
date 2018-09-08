@@ -5,34 +5,27 @@ Name: **Vytla Sai Kalyan**
 
 Class Id: **56**
 
-Team Member: **Sushma sri Surapaneni**
+Team Member: **Sushma Sri Surapaneni**
 
 Class Id: **48**
 
 ## **OBJECTIVE**
 
 The main objective of this ICP is to create a simple web application which shows the calories and weight and create your own necessary keys (Nutritionix and IBM Watson text to speech API’s).
+
 ## **APPROACH**
 
 ### **Step 1:** 
-First, we need to launch the web application and in the browser and 
+First, we need to launch the web application and in the browser and create a field for entering the item.
 
-![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/weather%20photos/firstmain.PNG)
+![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/ICP3/icp3/homepage.jpg)
 
 ### **Step 2:** 
-Now, User needs to enter State and City and click get Weather button and application will display weather for a selected location for next 5 hours which will have a temperature, condition, and Icon.
+Now, User needs to enter an item and click press and application will display calories and weight and then click the link below then audio of calories and weight will be heard.
 
-## INPUTS
+![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/ICP3/icp3/values.jpg)
 
-![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/weather%20photos/main.jgp.PNG)
-
-![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/weather%20photos/main1.jpg)
-
-![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/weather%20photos/Main2.jpg)
-
-## **SOURCE CODE**
-
-[SOURCE CODE](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/tree/master/weather%20code/Source%20Code)
+![](https://github.com/saikalyan552/CS551_TEAM14-1_ICP/blob/master/ICP3/icp3/video.jpg)
 
 ### **SOURCE CODE APPROACH**
 
