@@ -5,7 +5,7 @@ Name: **Vytla Sai Kalyan**
 
 Class Id: **56**
 
-Team Member: **Sushma Sri Surapaneni**
+
 
 Class Id: **48**
 
